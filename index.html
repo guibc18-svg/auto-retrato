@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto-retrato — Guilherme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Inter:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141210;
+    --paper:#ffffff;
+    --mist:#f5f4f2;
+    --line:#e6e3de;
+    --line-soft:#efece7;
+    --muted:#6f6a63;
+    --orange:#ff6a1a;
+    --orange-deep:#c1490a;
+    --orange-wash:#ffe9dc;
+    --pink:#ff5c8a;
+    --pink-deep:#93264c;
+    --pink-wash:#ffe4ee;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--mist);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.65;
+    font-size:17px;
+    padding:32px 20px 60px;
+    display:flex;
+    justify-content:center;
+  }
+  .sheet{
+    background:var(--paper);
+    width:100%;
+    max-width:760px;
+    border:1px solid var(--line);
+    border-radius:18px;
+    overflow:hidden;
+  }
+  .pad{padding:44px 48px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;
+    font-size:12px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  h2{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;
+    font-size:26px;
+    line-height:1.1;
+    letter-spacing:-.01em;
+    margin:8px 0 22px;
+  }
+  p{margin:0 0 14px}
+  p:last-child{margin-bottom:0}
+
+  /* the signature: color comes to "acender" a word */
+  .viva{position:relative;white-space:nowrap;font-weight:500;z-index:0}
+  .viva::after{
+    content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:38%;
+    background:var(--orange);border-radius:3px;z-index:-1;
+    transform-origin:left center;transform:scaleX(0);
+    animation:draw .7s cubic-bezier(.6,0,.2,1) forwards;
+  }
+  .viva.pink::after{background:var(--pink)}
+  .viva:nth-of-type(2)::after{animation-delay:.15s}
+  .viva:nth-of-type(3)::after{animation-delay:.3s}
+  @keyframes draw{to{transform:scaleX(1)}}
+  @media(prefers-reduced-motion:reduce){.viva::after{transform:scaleX(1);animation:none}}
+
+  /* HERO */
+  .hero{
+    background:var(--ink);
+    color:var(--paper);
+    padding:48px;
+    display:flex;
+    gap:30px;
+    align-items:center;
+  }
+  .avatar{
+    flex:0 0 auto;width:104px;height:104px;border-radius:50%;
+    border:3px solid var(--orange);
+    background:var(--orange-wash);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:46px;
+    color:var(--orange-deep);overflow:hidden;
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero .eyebrow{color:#b9b3aa}
+  .hero h1{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;font-size:44px;line-height:1;letter-spacing:-.02em;
+    margin:6px 0 14px;
+  }
+  .hero .essence{font-size:22px;line-height:1.3;color:#f3efe9;font-weight:400}
+  .hero .essence b{color:#fff;font-weight:500}
+  .hero .mark{color:var(--orange);font-weight:500}
+
+  .section{border-top:1px solid var(--line-soft)}
+
+  .lead{font-size:19px;line-height:1.55}
+
+  /* spectrum bars */
+  .bars{display:flex;flex-direction:column;gap:16px}
+  .bar-row{display:grid;grid-template-columns:1fr;gap:5px}
+  .bar-top{display:flex;justify-content:space-between;align-items:baseline}
+  .bar-name{font-weight:500;font-size:15px}
+  .bar-tag{font-family:'Space Mono',monospace;font-size:12px;color:var(--orange-deep);letter-spacing:.02em}
+  .bar-track{height:7px;background:var(--mist);border-radius:20px;position:relative}
+  .bar-dot{position:absolute;top:50%;width:15px;height:15px;border-radius:50%;background:var(--orange);transform:translate(-50%,-50%);border:2px solid var(--paper)}
+  .bar-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:2px}
+
+  /* chips */
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    border:1px solid var(--line);border-radius:22px;padding:7px 15px;
+    font-size:14.5px;background:var(--paper);
+  }
+  .chip.orange{background:var(--orange-wash);border-color:transparent;color:var(--orange-deep);font-weight:500}
+  .chip.pink{background:var(--pink-wash);border-color:transparent;color:var(--pink-deep);font-weight:500}
+  .chip.ink{background:var(--ink);border-color:transparent;color:#fff}
+
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+  .colhead{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+
+  /* actions */
+  .actions{display:flex;flex-direction:column;gap:0}
+  .act{
+    display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line-soft);align-items:flex-start;
+  }
+  .act:first-child{border-top:none;padding-top:0}
+  .act-num{
+    font-family:'Space Mono',monospace;font-weight:700;font-size:13px;color:var(--orange);
+    flex:0 0 auto;width:24px;padding-top:3px;
+  }
+  .act-body h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;font-size:17px;margin-bottom:2px}
+  .act-body p{font-size:14.5px;color:var(--muted);margin:0}
+
+  .northstar{
+    background:var(--mist);border-radius:14px;padding:28px 30px;
+  }
+  .northstar p{font-size:19px;line-height:1.5}
+  .northstar .who{color:var(--pink-deep);font-weight:500}
+
+  .foot{
+    padding:22px 48px;background:var(--ink);color:#9a948b;
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  }
+  .foot .dot{color:var(--orange)}
+
+  @media(max-width:620px){
+    body{padding:14px 10px 40px}
+    .pad{padding:30px 24px}
+    .hero{flex-direction:column;text-align:center;padding:36px 24px;gap:20px}
+    .hero h1{font-size:36px}
+    .hero .essence{font-size:19px}
+    .twocol{grid-template-columns:1fr;gap:24px}
+    .foot{padding:20px 24px}
+  }
+  @media print{
+    body{background:#fff;padding:0}
+    .sheet{border:none;max-width:none;border-radius:0}
+    .viva::after{transform:scaleX(1);animation:none}
+    .hero,.foot{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="avatar"><img src="assets/foto_rosto.jpg" alt="Guilherme"></div>
+    <div>
+      <div class="eyebrow">auto-retrato</div>
+      <h1>Guilherme</h1>
+      <p class="essence">Gosto de viver o dia de forma <span class="mark">intensa</span>, mas preciso de rotina e organização pra isso funcionar.</p>
+    </div>
+  </header>
+
+  <!-- ESSÊNCIA -->
+  <section class="pad">
+    <div class="eyebrow">quem eu sou</div>
+    <h2>Resumo</h2>
+    <p class="lead">Gosto de aproveitar o dia e sentir, no fim, que fiz coisas. Funciono melhor com <span class="viva">movimento</span>, gente por perto e coisas novas. Ao mesmo tempo, preciso de rotina e de saber o que vou fazer na semana — sem isso, eu travo. Não gosto de improviso total.</p>
+  </section>
+
+  <!-- COMO FUNCIONO -->
+  <section class="pad section">
+    <div class="eyebrow">traços</div>
+    <h2>Como eu funciono</h2>
+    <div class="bars">
+      <div class="bar-row">
+        <div class="bar-top"><span class="bar-name">Com as pessoas</span><span class="bar-tag">bem social</span></div>
+        <div class="bar-track"><div class="bar-dot" style="left:86%"></div></div>
+        <div class="bar-ends"><span>recarrego sozinho</span><span>recarrego com gente</span></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top"><span class="bar-name">Como decido</span><span class="bar-tag">pela cabeça</span></div>
+        <div class="bar-track"><div class="bar-dot" style="left:15%"></div></div>
+        <div class="bar-ends"><span>lógica</span><span>o que sinto</span></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top"><span class="bar-name">Meu foco</span><span class="bar-tag">flexível</span></div>
+        <div class="bar-track"><div class="bar-dot" style="left:50%"></div></div>
+        <div class="bar-ends"><span>uma coisa por vez</span><span>várias ao mesmo tempo</span></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top"><span class="bar-name">O que me atrai</span><span class="bar-tag">o novo</span></div>
+        <div class="bar-track"><div class="bar-dot" style="left:85%"></div></div>
+        <div class="bar-ends"><span>o conhecido</span><span>o inédito</span></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top"><span class="bar-name">Meu ritmo</span><span class="bar-tag">intenso</span></div>
+        <div class="bar-track"><div class="bar-dot" style="left:88%"></div></div>
+        <div class="bar-ends"><span>calmo</span><span>intenso</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="pad section">
+    <div class="eyebrow">o que mais importa</div>
+    <h2>Meus valores</h2>
+    <div class="chips">
+      <span class="chip orange">Liberdade</span>
+      <span class="chip orange">Saúde</span>
+      <span class="chip orange">Diversão</span>
+      <span class="chip orange">Crescimento</span>
+      <span class="chip orange">Criatividade</span>
+    </div>
+  </section>
+
+  <!-- O QUE ME MOVE -->
+  <section class="pad section">
+    <div class="eyebrow">gostos</div>
+    <h2>Gostos e energia</h2>
+    <div class="twocol">
+      <div>
+        <div class="colhead">o que me dá energia</div>
+        <div class="chips">
+          <span class="chip orange">Academia de manhã</span>
+          <span class="chip">Mexer o corpo</span>
+          <span class="chip">Fazer coisas novas</span>
+          <span class="chip">Jogar</span>
+          <span class="chip">Ambientes animados</span>
+          <span class="chip">Conversar em viagem</span>
+          <span class="chip">Planejar algo novo</span>
+          <span class="chip pink">Cor rosa</span>
+        </div>
+      </div>
+      <div>
+        <div class="colhead">o que me tira energia</div>
+        <div class="chips">
+          <span class="chip">Trabalhar à noite</span>
+          <span class="chip">Pressão</span>
+          <span class="chip">Semana sem plano</span>
+          <span class="chip">Ficar parado</span>
+          <span class="chip">Silêncio demais</span>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:26px">
+      <div class="colhead">comidas que gosto</div>
+      <div class="chips">
+        <span class="chip orange">Lanche</span>
+        <span class="chip orange">Pizza</span>
+        <span class="chip orange">Sushi</span>
+        <span class="chip orange">Yakisoba</span>
+        <span class="chip orange">Esfiha</span>
+        <span class="chip orange">Coxinha</span>
+        <span class="chip orange">Torta de limão</span>
+        <span class="chip">Frango</span>
+        <span class="chip">Morango com chocolate</span>
+        <span class="chip">Uva com Bis</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE EU TRABALHO -->
+  <section class="pad section">
+    <div class="eyebrow">o que me atrapalha</div>
+    <h2>Onde eu travo</h2>
+    <p class="lead">Três coisas me seguram: <span class="viva pink">insegurança</span>, medo de arriscar e procrastinação. Sinto que ajo menos do que gostaria.</p>
+    <p>Meu plano não é "decidir ser corajoso". É criar situações e rotinas que me empurrem pra agir — quando estou em movimento e com o dia organizado, essas travas diminuem.</p>
+  </section>
+
+  <!-- PRA ONDE EU VOU -->
+  <section class="pad section">
+    <div class="eyebrow">próximos passos</div>
+    <h2>O que eu vou começar</h2>
+    <div class="actions">
+      <div class="act">
+        <div class="act-num">01</div>
+        <div class="act-body"><h3>Marcar a primeira aula de zouk</h3><p>Procurar uma escola de dança e agendar uma aula com data definida.</p></div>
+      </div>
+      <div class="act">
+        <div class="act-num">02</div>
+        <div class="act-body"><h3>Uma coisa nova por mês</h3><p>Uma trilha, um lugar que eu não conheço ou uma viagem curta de fim de semana.</p></div>
+      </div>
+      <div class="act">
+        <div class="act-num">03</div>
+        <div class="act-body"><h3>Trabalhar fora de casa às vezes</h3><p>Levar o trabalho pra um café algumas vezes na semana, pra ter mais movimento e gente no dia.</p></div>
+      </div>
+      <div class="act">
+        <div class="act-num">04</div>
+        <div class="act-body"><h3>Planejar a semana no domingo</h3><p>Separar 10 minutos pra decidir o que fazer em cada dia e nos tempos livres, e evitar a semana sem plano.</p></div>
+      </div>
+      <div class="act">
+        <div class="act-num">05</div>
+        <div class="act-body"><h3>Continuar indo à academia de manhã</h3><p>É a rotina que já funciona pra mim. A meta aqui é só não largar.</p></div>
+      </div>
+      <div class="act">
+        <div class="act-num">06</div>
+        <div class="act-body"><h3>Jogar mais, inclusive sozinho</h3><p>É algo que me diverte e que eu acabo evitando por achar que deveria estar fazendo outra coisa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NORTE -->
+  <section class="pad section">
+    <div class="northstar">
+      <p>Meu objetivo: daqui a 5 anos, poder dizer que <span class="viva">aproveitei bem</span> esse tempo. Uso como referência a <span class="who">Amanda e o Felipe</span> — são boas com os outros, seguras de si e sabem aproveitar a vida.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>auto-retrato de guilherme</span>
+    <span><span class="dot">●</span> feito pra conversar com a psicóloga</span>
+  </footer>
+
+</main>
+</body>
+</html>

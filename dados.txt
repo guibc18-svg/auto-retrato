@@ -1,0 +1,111 @@
+MEUS DADOS — AUTO-RETRATO DO GUILHERME
+(conteúdo para montar a página)
+
+============================================================
+1. IDENTIDADE
+============================================================
+Nome: Guilherme
+Frase-resumo: Gosto de viver o dia de forma intensa, mas preciso de
+rotina e organização pra isso funcionar.
+Foto: assets/foto_rosto.jpg (usar num círculo com aro laranja)
+
+============================================================
+2. RESUMO (quem eu sou)
+============================================================
+Gosto de aproveitar o dia e sentir, no fim, que fiz coisas. Funciono
+melhor com movimento, gente por perto e coisas novas. Ao mesmo tempo,
+preciso de rotina e de saber o que vou fazer na semana — sem isso, eu
+travo. Não gosto de improviso total.
+
+============================================================
+3. COMO EU FUNCIONO (eixos)
+Cada eixo tem uma posição de 0 a 100 (esquerda -> direita)
+============================================================
+Com as pessoas: recarrego sozinho (0) -> recarrego com gente (100) = 86  [bem social]
+Como decido: lógica (0) -> o que sinto (100) = 15  [pela cabeça]
+Meu foco: uma coisa por vez (0) -> várias ao mesmo tempo (100) = 50  [flexível]
+O que me atrai: o conhecido (0) -> o inédito (100) = 85  [o novo]
+Meu ritmo: calmo (0) -> intenso (100) = 88  [intenso]
+
+============================================================
+4. MEUS VALORES (5)
+============================================================
+Liberdade, Saúde, Diversão, Crescimento, Criatividade
+
+============================================================
+5. GOSTOS E ENERGIA
+============================================================
+O que me dá energia:
+- Academia de manhã
+- Mexer o corpo
+- Fazer coisas novas
+- Jogar
+- Ambientes animados
+- Conversar em viagem
+- Planejar algo novo
+- Cor rosa
+
+O que me tira energia:
+- Trabalhar à noite
+- Pressão
+- Semana sem plano
+- Ficar parado
+- Silêncio demais
+
+Comidas que gosto:
+- Lanche
+- Pizza
+- Sushi
+- Yakisoba
+- Esfiha
+- Coxinha
+- Torta de limão
+- Frango
+- Morango com chocolate
+- Uva com Bis
+
+============================================================
+6. ONDE EU TRAVO
+============================================================
+Três coisas me seguram: insegurança, medo de arriscar e procrastinação.
+Sinto que ajo menos do que gostaria.
+Meu plano não é "decidir ser corajoso". É criar situações e rotinas que
+me empurrem pra agir — quando estou em movimento e com o dia organizado,
+essas travas diminuem.
+
+============================================================
+7. O QUE EU VOU COMEÇAR (próximos passos)
+============================================================
+01. Marcar a primeira aula de zouk
+    Procurar uma escola de dança e agendar uma aula com data definida.
+02. Uma coisa nova por mês
+    Uma trilha, um lugar que eu não conheço ou uma viagem curta de fim de semana.
+03. Trabalhar fora de casa às vezes
+    Levar o trabalho pra um café algumas vezes na semana, pra ter mais movimento e gente no dia.
+04. Planejar a semana no domingo
+    Separar 10 minutos pra decidir o que fazer em cada dia e nos tempos livres, e evitar a semana sem plano.
+05. Continuar indo à academia de manhã
+    É a rotina que já funciona pra mim. A meta aqui é só não largar.
+06. Jogar mais, inclusive sozinho
+    É algo que me diverte e que eu acabo evitando por achar que deveria estar fazendo outra coisa.
+
+============================================================
+8. MEU OBJETIVO / REFERÊNCIAS
+============================================================
+Daqui a 5 anos, quero poder dizer que aproveitei bem esse tempo.
+Referências: Amanda e Felipe — são boas com os outros, seguras de si
+e sabem aproveitar a vida.
+
+============================================================
+9. PREFERÊNCIAS DE DESIGN (importante manter)
+============================================================
+- Base: branco / cinza bem claro + preto. O preto e branco fazem a
+  estrutura; a cor entra só pra complementar e "dar vida", na medida certa.
+- Cor principal de destaque: laranja (#ff6a1a).
+- Cor secundária, discreta: rosa (#ff5c8a).
+- Nada de neutrão o tempo todo, mas também nada de colorido demais.
+- Fontes: display "Bricolage Grotesque"; corpo "Inter"; rótulos "Space Mono".
+- Detalhe de assinatura: o laranja funciona como um marca-texto que
+  "acende" só as palavras-chave (ex: "intensa", "movimento", "aproveitei bem").
+- Tom do texto: prático e direto. Sem frases inspiracionais ou muito
+  adjetivadas. Explicar as coisas de forma concreta.
